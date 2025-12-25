@@ -1,0 +1,27 @@
+Mô tả các thực thể
+1. SinhVien
+- MaSV (PK)
+- TenSV
+2. MonHoc
+- MaMon (PK)
+- TenMon
+- SoTinChi
+3. MucTieuHocTap
+- MaMucTieu (PK)
+- NoiDungMucTieu
+- MaMon (FK)
+
+Mô tả các mối quan hệ
+1. SinhVien - HOC - MonHoc
+Quan hệ: HOC
+SinhVien: 1
+MonHoc: N
+Một sinh viên có thể học nhiều môn học
+2. MonHoc — CO — MucTieuHocTap
+Quan hệ: CO
+MonHoc: 1
+MucTieuHocTap: N
+Mỗi môn học có thể có nhiều mục tiêu học tập
+Mỗi mục tiêu chỉ thuộc về một môn học
+
+
